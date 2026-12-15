@@ -1,15 +1,15 @@
-> **Changwon Moon**<br>
-> Data Science, Kwangwoon University · Mar 2022 – Jun 2026
+> **문창원**<br>
+> 광운대학교 데이터사이언스 전공 · 2022년 3월 ~ 2026년 6월
 
-### 👋 About Me
+### 👋 자기소개
 
-- I'm interested in backend development and software architecture.
+- 백엔드 개발과 소프트웨어 아키텍처에 관심이 많습니다.
 
-Email · [ansckddnjs170@naver.com](mailto:ansckddnjs170@naver.com)
+이메일 · [ansckddnjs170@naver.com](mailto:ansckddnjs170@naver.com)
 
-### Tech Stack
+### 기술 스택
 
-#### Languages
+#### 프로그래밍 언어
 
 <p>
   <img src="https://img.shields.io/badge/Java%2025-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" height="20" alt="Java 25">
@@ -18,7 +18,7 @@ Email · [ansckddnjs170@naver.com](mailto:ansckddnjs170@naver.com)
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square&amp;logo=c&amp;logoColor=white" height="20" alt="C">
 </p>
 
-#### Backend
+#### 백엔드
 
 <p>
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" height="20" alt="Spring Boot">
@@ -32,8 +32,8 @@ Email · [ansckddnjs170@naver.com](mailto:ansckddnjs170@naver.com)
   <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&amp;logo=grafana&amp;logoColor=white" height="20" alt="Grafana">
 </p>
 
-### Programmers Devcourse Projects
+### 프로그래머스 데브코스 프로젝트
 
 - 2026.09–10 · **GameLog** — [게임 데이터 수집·동기화](https://github.com/prgrms-be-devcourse/NBE12-14-2-3355)와 검색 API 개발, [자동완성·목록 조회](https://github.com/ansckddnjs17/NBE12-14-3-3355) 성능 개선
-- 2026.11–12 · **RE:ACT (Final Project)** — 강연 음성 전사 복구, AI 회고 보고서 개발
+- 2026.11–12 · **RE:ACT (최종 프로젝트)** — 강연 음성 전사 복구, AI 회고 보고서 개발
 
