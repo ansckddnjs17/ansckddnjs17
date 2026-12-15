@@ -1,8 +1,9 @@
-## 문창원
+> **Changwon Moon**<br>
+> Data Science, Kwangwoon University · Mar 2022 – Jun 2026
 
-광운대학교 데이터사이언스 전공 · 2022.03–2026.06
+### 👋 About Me
 
-백엔드 개발과 소프트웨어 아키텍처에 관심이 많습니다.
+- I'm interested in backend development and software architecture.
 
 Email · [ansckddnjs170@naver.com](mailto:ansckddnjs170@naver.com)
 
